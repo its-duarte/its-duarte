@@ -14,7 +14,7 @@
 
 </div>
 
-Construo automações e soluções de IA que melhoram o atendimento ao cliente. Vim do atendimento e das vendas, então entendo a dor do cliente e as metas do negócio, não só a parte técnica.
+Construo automações e soluções de IA que melhoram toda a operação e infraestrutura dos setores para facilitar e agilizar processos manuais e massantes
 
 ---
 
