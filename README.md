@@ -14,17 +14,17 @@
 
 </div>
 
-Construo automações e soluções de IA que melhoram toda a operação e infraestrutura dos setores para facilitar e agilizar processos manuais e massantes
+Construo automações e soluções de IA que melhoram toda a operação e infraestrutura dos setores para facilitar e agilizar processos manuais e massantes.
 
 ---
 
 ## O que eu faço
 
 - 🧠 Workflows de automação no **n8n** e no **HubSpot**
-- 🤖 **Agentes de IA** com supervisor, subagentes especialistas, guardrails e atendimento pelo Slack
-- 📊 Análises com IA, como identificação de possíveis casos de churn e resumos de atendimentos
-- 🧑‍💻 Assistente de IA pessoal que apoia atendentes na finalização de chats
-- 🔁 Melhoria contínua da IA principal da empresa, com Machine Learning
+- 🤖 **Agentes de IA** com supervisor, subagentes especialistas, guardrails
+- 📊 **Análises com IA**, como identificação de possíveis casos de churn e resumos de atendimentos
+- 🧑‍💻 **Assistente de IA pessoal** que apoia toda a empresa no funcionamento do sistema ERP
+- 🔁 Melhoria contínua da IA principal da empresa, com Machine Learning e criação de novas IA's de funcionalidades que vão ter contato com cliente final
 - 🧩 **Custom Code** no HubSpot, com APIs, associações entre registros e tratamento de erros
 - 🔎 Análise de dados e revisão de automações do CRM: segmentação, filas e motivos de contato
 
@@ -32,8 +32,7 @@ Construo automações e soluções de IA que melhoram toda a operação e infrae
 
 - **Plataforma de onboarding para time de suporte** (projeto interno, código privado): trilhas, quizzes, gamificação e painel de acompanhamento do time. React, TypeScript, Supabase, Vercel.
 - **Automações de CRM e atendimento no HubSpot** (projeto interno, código privado): workflows, Custom Code e análises de dados para as áreas de suporte, onboarding e relacionamento. HubSpot, Node.js, Python, n8n, Slack.
-
-- **Agentes de IA no n8n** (projeto interno, código privado): supervisor com subagentes, guardrails, agentes que consultam o CRM e integração com o Slack. n8n, HubSpot API, JavaScript, Slack.
+- **Agentes de IA no n8n** (projeto interno, código privado): supervisor com subagentes, guardrails, agentes que consultam o CRM. n8n, HubSpot API, JavaScript.
 
 ### Agentes de IA no n8n
 
@@ -41,7 +40,7 @@ Trabalho feito com desenvolvimento assistido por IA: eu defino o problema, as re
 
 | Frente | O que foi desenvolvido | Status |
 | --- | --- | --- |
-| 🛡️ **Guardrail de escopo** | O agente principal responde só sobre o negócio e recusa assuntos de fora | Publicado e testado no Slack |
+| 🛡️ **Guardrail de escopo** | O agente principal responde só sobre o negócio e recusa assuntos de fora | Publicado e testado |
 | 🧭 **Supervisor e subagentes** | Regras de quando chamar o especialista, o que enviar a ele e como usar a resposta, com citação da fonte e sem inventar links | Publicado |
 | 📚 **Subagente com base de conhecimento** | Revisão do prompt de um especialista que consulta a documentação oficial e avisa quando não encontra a resposta | Prompt revisado |
 | 📉 **Analista de risco de negócios** | Agente que cruza negócio, contatos, notas, chamadas, reuniões e tarefas do CRM | Rascunho, testado com dados reais |
@@ -77,7 +76,7 @@ flowchart LR
 | 🧠 **Resumos com IA** | Histórico do cliente na abertura do chamado, resumo do atendimento no fechamento e resumos para onboarding e relacionamento |
 | 🔗 **Qualidade dos dados** | Associação entre tickets, contatos e empresas por documento ou WhatsApp |
 | 🚀 **Onboarding** | Agendamento de treinamentos, passagem entre times, contatos operacionais e sincronização de dados |
-| 💬 **Retorno sobre a IA** | Avaliações negativas enviadas ao Slack, separando atendimentos da IA e de pessoas, com link para a conversa |
+| 💬 **Retorno sobre a IA** | Avaliações negativas enviadas ao Slack e criação de card no Notion para acompanhamento de melhoria contínua, separando atendimentos da IA e de pessoas, com link para a conversa |
 | ♻️ **Retenção** | Tarefas e tickets de cancelamento e reativação, e análise com IA de estornos |
 
 **Análises que apoiam decisões**
