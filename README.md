@@ -1,15 +1,27 @@
+<div align="center">
+
 # Olá, eu sou o Lucas Duarte 👋
 
 **Engenheiro de IA júnior · Automação e IA aplicada ao atendimento ao cliente**
+
 📍 Vila Velha, Espírito Santo, Brasil
+
+![Agentes de IA](https://img.shields.io/badge/Agentes_de_IA-111111?style=for-the-badge)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)
+
+[O que eu faço](#o-que-eu-faço) · [Projetos](#projetos-em-destaque) · [Agentes no n8n](#agentes-de-ia-no-n8n) · [HubSpot](#hubspot-na-prática) · [Stack](#stack) · [Como eu trabalho com IA](#como-eu-trabalho-com-ia) · [Contato](#vamos-conversar)
+
+</div>
 
 Construo automações e soluções de IA que melhoram o atendimento ao cliente. Vim do atendimento e das vendas, então entendo a dor do cliente e as metas do negócio, não só a parte técnica.
 
-[O que eu faço](#o-que-eu-faço) · [Projetos](#projetos-em-destaque) · [Stack](#stack) · [Como eu trabalho com IA](#como-eu-trabalho-com-ia) · [Contato](#vamos-conversar)
+---
 
 ## O que eu faço
 
 - 🧠 Workflows de automação no **n8n** e no **HubSpot**
+- 🤖 **Agentes de IA** com supervisor, subagentes especialistas, guardrails e atendimento pelo Slack
 - 📊 Análises com IA, como identificação de possíveis casos de churn e resumos de atendimentos
 - 🧑‍💻 Assistente de IA pessoal que apoia atendentes na finalização de chats
 - 🔁 Melhoria contínua da IA principal da empresa, com Machine Learning
@@ -20,6 +32,41 @@ Construo automações e soluções de IA que melhoram o atendimento ao cliente. 
 
 - **Plataforma de onboarding para time de suporte** (projeto interno, código privado): trilhas, quizzes, gamificação e painel de acompanhamento do time. React, TypeScript, Supabase, Vercel.
 - **Automações de CRM e atendimento no HubSpot** (projeto interno, código privado): workflows, Custom Code e análises de dados para as áreas de suporte, onboarding e relacionamento. HubSpot, Node.js, Python, n8n, Slack.
+
+- **Agentes de IA no n8n** (projeto interno, código privado): supervisor com subagentes, guardrails, agentes que consultam o CRM e integração com o Slack. n8n, HubSpot API, JavaScript, Slack.
+
+### Agentes de IA no n8n
+
+Trabalho feito com desenvolvimento assistido por IA: eu defino o problema, as regras e o que pode ser publicado.
+
+| Frente | O que foi desenvolvido | Status |
+| --- | --- | --- |
+| 🛡️ **Guardrail de escopo** | O agente principal responde só sobre o negócio e recusa assuntos de fora | Publicado e testado no Slack |
+| 🧭 **Supervisor e subagentes** | Regras de quando chamar o especialista, o que enviar a ele e como usar a resposta, com citação da fonte e sem inventar links | Publicado |
+| 📚 **Subagente com base de conhecimento** | Revisão do prompt de um especialista que consulta a documentação oficial e avisa quando não encontra a resposta | Prompt revisado |
+| 📉 **Analista de risco de negócios** | Agente que cruza negócio, contatos, notas, chamadas, reuniões e tarefas do CRM | Rascunho, testado com dados reais |
+| 🤝 **Preparador de reuniões comerciais** | Agente que reúne o histórico do cliente no CRM antes da conversa | Rascunho, testado com dados reais |
+| 🔄 **Do HubSpot para o n8n** | Mapeamento de 8 agentes: 2 recriados no n8n e 3 de análise de carteira com a arquitetura desenhada | Em andamento |
+
+**Como o agente principal decide**
+
+```mermaid
+flowchart LR
+    A[Pergunta no Slack] --> B{Está no escopo?}
+    B -- Não --> C[Recusa e explica o que pode fazer]
+    B -- Sim --> D[Supervisor]
+    D --> E[Base de conhecimento]
+    D --> F[Subagente especialista]
+    E --> G[Resposta com fonte ou limite declarado]
+    F --> G
+```
+
+**Melhorias e correções**
+
+- **Consultas com limite:** as ferramentas dos novos agentes só leem o CRM e limitam os resultados de cada busca, para não sobrecarregar o n8n
+- **Cálculo fora da conversa:** nos agentes de carteira, desenhei o HubSpot para calcular os sinais e o agente para ler só o resultado
+- **Prompt íntegro:** o editor alterava nomes técnicos nas instruções ao salvar; a causa foi encontrada e o texto, corrigido
+- **Diagnóstico de plataforma:** investigação do aviso de publicação que reaparecia e não afetava a versão em uso
 
 ### HubSpot na prática
 
@@ -39,6 +86,17 @@ Construo automações e soluções de IA que melhoram o atendimento ao cliente. 
 - **Filas de atendimento:** medi a entrada de chamados por dia e por perfil de cliente, com as limitações da estimativa registradas
 - **Motivos de contato:** comparei os assuntos dos clientes de maior valor com os da base geral para apontar oportunidades de prevenção
 - **Dados para upsell:** levantei os módulos contratados e os campos que podem definir um cliente ativo, e descartei os que estavam vazios
+
+**Workflows de churn e upsell** · corrigidos, desligados e aguardando validação com dados reais
+
+São três workflows com Custom Code, que preparam sinais de risco e de oportunidade para os agentes de IA. O que a revisão corrigiu:
+
+- **Regra conferida com casos reais:** uma etapa tratada como aberta era, na prática, fechada, e o indicador ficaria sempre em zero; a regra foi refeita a partir da sequência real dos tickets
+- **Gatilho mais seguro:** a versão anterior podia inscrever todos os tickets ao ser ligada; a nova reage só às etapas e aos pipelines relevantes
+- **Dados no formato certo:** gravação pelos valores internos do CRM, e não pelos nomes exibidos na tela
+- **Saída e retorno de clientes:** quem cancela e volta não fica marcado como perdido para sempre
+- **Menos carga na API:** o cálculo de churn lê os tickets em lote, com limite por empresa
+- **Conferência:** testes locais com casos simulados e checksum do código antes de gravar
 
 **Como uma mudança é feita com segurança**
 
