@@ -2,7 +2,7 @@
 
 # Olá, eu sou o Lucas Duarte 👋
 
-**Engenheiro de IA júnior · Automação e IA aplicada ao atendimento ao cliente**
+**Engenheiro de IA júnior · Automação e IA para facilitar e automatizar toda a operação da infraestrutura**
 
 📍 Vila Velha, Espírito Santo, Brasil
 
