@@ -121,6 +121,10 @@ Versões genéricas, escritas do zero com apoio de IA e com dados fictícios, pa
 | 🧠 [hubspot-ticket-history-ai](https://github.com/its-duarte/hubspot-ticket-history-ai) | Preparo de históricos para resumos com IA |
 | 🔀 [hubspot-support-routing](https://github.com/its-duarte/hubspot-support-routing) | Roteamento de atendimento com decisões explicáveis |
 | 🛡️ [hubspot-workflow-safe-update](https://github.com/its-duarte/hubspot-workflow-safe-update) | Alteração de workflows com simulação, backup e conferência |
+| 🚨 [n8n-alerta-agente-slack](https://github.com/its-duarte/n8n-alerta-agente-slack) | Alerta de um agente no Slack, com IDs vindos do atendimento, não da IA |
+| 🧭 [guardrails-ia-suporte](https://github.com/its-duarte/guardrails-ia-suporte) | Guardrails em que a IA declara a decisão e o código confere |
+| 🔎 [n8n-agente-crm-leitura](https://github.com/its-duarte/n8n-agente-crm-leitura) | Agente que só consulta o CRM, com limite em cada busca |
+| 📈 [sinais-crm-para-agentes](https://github.com/its-duarte/sinais-crm-para-agentes) | Sinais de risco e oportunidade calculados antes da conversa |
 
 ## Stack
 
