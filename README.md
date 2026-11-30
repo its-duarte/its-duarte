@@ -94,3 +94,7 @@ Em breve: projetos públicos com demonstração.
 ## Idiomas
 
 🇧🇷 Português (nativo) · 🇺🇸 Inglês (intermediário)
+
+## Vamos conversar?
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/lucas-duarte-44415430b/)
