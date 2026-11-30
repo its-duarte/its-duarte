@@ -110,7 +110,17 @@ flowchart LR
 
 Workflows novos são criados desligados e só são ativados com autorização. Cada Custom Code tem uma descrição com entradas, saídas, APIs usadas e comportamento em caso de erro.
 
-Em breve: projetos públicos com demonstração.
+### Projetos públicos
+
+Versões genéricas, escritas do zero com apoio de IA e com dados fictícios, para demonstrar tipos de solução que desenvolvi. Todas têm testes.
+
+| Projeto | O que demonstra |
+| --- | --- |
+| 🎯 [hubspot-nine-box](https://github.com/its-duarte/hubspot-nine-box) | Segmentação de clientes em uma matriz Nine Box |
+| 🔗 [hubspot-company-matcher](https://github.com/its-duarte/hubspot-company-matcher) | Associação segura de empresas por CPF, CNPJ ou telefone |
+| 🧠 [hubspot-ticket-history-ai](https://github.com/its-duarte/hubspot-ticket-history-ai) | Preparo de históricos para resumos com IA |
+| 🔀 [hubspot-support-routing](https://github.com/its-duarte/hubspot-support-routing) | Roteamento de atendimento com decisões explicáveis |
+| 🛡️ [hubspot-workflow-safe-update](https://github.com/its-duarte/hubspot-workflow-safe-update) | Alteração de workflows com simulação, backup e conferência |
 
 ## Stack
 
