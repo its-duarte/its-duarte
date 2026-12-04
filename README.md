@@ -4,7 +4,9 @@
 
 **Engenheiro de IA júnior · Automação e IA para facilitar e automatizar toda a operação da infraestrutura**
 
-📍 Vila Velha, Espírito Santo, Brasil
+Construo agentes de IA com guardrails e automações em n8n e HubSpot que tiram o trabalho manual e repetitivo da operação — com supervisor, subagentes especialistas e testes antes de publicar.
+
+📍 Vila Velha, ES · 💬 [LinkedIn — Lucas Duarte](https://www.linkedin.com/in/lucas-duarte-44415430b/)
 
 ![Agentes de IA](https://img.shields.io/badge/Agentes_de_IA-111111?style=for-the-badge)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
@@ -13,8 +15,6 @@
 [O que eu faço](#o-que-eu-faço) · [Projetos](#projetos-em-destaque) · [Agentes no n8n](#agentes-de-ia-no-n8n) · [HubSpot](#hubspot-na-prática) · [Stack](#stack) · [Como eu trabalho com IA](#como-eu-trabalho-com-ia) · [Contato](#vamos-conversar)
 
 </div>
-
-Construo automações e soluções de IA que melhoram toda a operação e infraestrutura dos setores para facilitar e agilizar processos manuais e massantes.
 
 ---
 
